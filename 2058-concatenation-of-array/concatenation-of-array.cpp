@@ -5,8 +5,8 @@ public:
         vector<int> ans(2*n); // making double size of vector
 
         for(int i=0 ; i< n ; i++){//now pushing the value in ans(2*n)
-            ans[i] = nums[i];
-            ans[i + n] = nums[i];
+            ans[i] = nums[i];//its gonna put num i in ans i
+            ans[i + n] = nums[i];//its gonna do i+n and put the value
         }
         return ans;
     }
